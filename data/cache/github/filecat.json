@@ -14,6 +14,16 @@
       "at": "2026-12-23T09:39:37.325Z",
       "source": "html",
       "reason": "not found"
+    },
+    {
+      "at": "2026-12-24T09:53:27.080Z",
+      "source": "api",
+      "reason": "repository not found"
+    },
+    {
+      "at": "2026-12-24T09:53:27.080Z",
+      "source": "html",
+      "reason": "not found"
     }
   ],
   "sourceDescription": "A cross-platform file manager with multiple panels and tabs, deep file inspection, deleted-file recovery, and support for archives and remote servers.",
