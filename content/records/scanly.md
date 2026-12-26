@@ -8,7 +8,6 @@ sourceDescription: "Scanly — scanner & PDF editor for Android: document scanni
 platforms:
   - android
 tags:
-  - android
   - barcode-scanner
   - document-ocr
   - document-scanner
@@ -41,6 +40,11 @@ caveats:
   - "The optional AI features need a sign-in, send the page or recording to a hosted service, and have paid plans beyond the free credits."
   - "The server code for those AI features is not public."
   - "The app uses some Google libraries (ML Kit, Firebase, AdMob)."
+seo:
+  title: "Scanly: Open Source Document Scanner"
+  description: "Scanly scans documents to PDF, recognizes text and edits PDF files offline on Android. Open source under the Apache License, with optional paid AI."
+licenses:
+  - apache-2.0
 addedAt: 2026-12-25
 submittedBy: Azyrn
 ---
